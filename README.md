@@ -30,14 +30,9 @@ Then visit `http://localhost:8000`.
 
 The transformed HYG data in `stars.bin` carry the source's [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/). To rebuild them, download the [pinned HYG 4.1 CSV](https://raw.githubusercontent.com/astronexus/HYG-Database/c7f7f883fe678cc7680169a50ccd7dcc49b060ce/hyg/CURRENT/hygdata_v41.csv) and run `python3 scripts/build-star-catalog.py hygdata_v41.csv`.
 
-## Maintenance
+## Updating
 
-- Add news to `.news-list` in `index.html`, newest first. Use `<time datetime="YYYY-MM-DD">Mon D, YYYY</time>` for confirmed announcement dates.
-- Update publications with links to papers, preprints, code, and related pages; keep venue and track details consistent with news. Keep the publication timeline in reverse chronological order, newest first. Use the confirmed milestone dates: 22 May 2026 for Improved Dual Attack and 7 July 2026 for the IEEE QCE paper. Do not replace these with arXiv submission dates.
-- Add a CV section and navigation link when a downloadable CV is ready.
-- Add repository links when project code is available.
-- Add a talks section when slides or event details are available.
-- Keep `sitemap.xml` current when the canonical URL or main page changes.
+To change the news, publications or code links, edit `index.html`. Keep `sitemap.xml` up to date if the canonical URL changes.
 
 ## Pre-Push Checks
 
